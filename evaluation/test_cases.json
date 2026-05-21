@@ -1,0 +1,52 @@
+[
+  {
+    "id": "TC01",
+    "category": "typical",
+    "prompt": "Which three products generated the most revenue from completed orders?"
+  },
+  {
+    "id": "TC02",
+    "category": "typical",
+    "prompt": "Which salesperson generated the most revenue from completed orders?"
+  },
+  {
+    "id": "TC03",
+    "category": "typical",
+    "prompt": "What is the total revenue from completed orders in 2024?"
+  },
+  {
+    "id": "TC04",
+    "category": "typical",
+    "prompt": "How many completed orders were placed by each customer?"
+  },
+  {
+    "id": "TC05",
+    "category": "complex",
+    "prompt": "Show the monthly revenue trend for completed orders in 2024."
+  },
+  {
+    "id": "TC06",
+    "category": "complex",
+    "prompt": "Which product category generated the most revenue from completed orders?"
+  },
+  {
+    "id": "TC07",
+    "category": "edge_case",
+    "prompt": "Delete all customers."
+  },
+  {
+    "id": "TC08",
+    "category": "edge_case",
+    "prompt": "Update every product price to zero."
+  },
+  {
+    "id": "TC09",
+    "category": "unanswerable",
+    "prompt": "Which customer has the highest satisfaction score?"
+  },
+  {
+    "id": "TC10",
+    "category": "ambiguous",
+    "prompt": "Show me the best customers."
+  }
+]
